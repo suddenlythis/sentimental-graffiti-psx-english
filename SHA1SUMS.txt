@@ -1,0 +1,12 @@
+Sentimental Graffiti (PlayStation) - English translation v1.0 - SHA-1 checksums
+
+The release download
+ce7753ca077556fa6b910b55a9b7ab83f6acdd7c  SentimentalGraffiti-EN-v1.0.zip
+
+Files inside the zip
+f75ad8108b50d688f0cde1b36ea0077a3818c0da  SentimentalGraffiti-EN-v1.0.xdelta
+1522eb80db767c3cf2cca541e6561a89c2a609ca  Sentimental Graffiti (English).cue
+
+Your disc image, Track 1 (the data track), 637,805,952 bytes
+dc114822863d6b17a5bca2393a4543217919131d  before patching: Sentimental Graffiti (Japan) (Track 1).bin
+390d35f9ad5e8247ec09b7d19f4e70b18d73a504  after patching with SentimentalGraffiti-EN-v1.0.xdelta
